@@ -1,112 +1,126 @@
-<h1 align="center">Olá! Eu sou o Eduardo 👋</h1>
+<div align="center">
 
-<h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1c1c1c&height=200&section=header&text=Eduardo%20Carlos&fontSize=50&fontColor=EF9F27&fontAlignY=38&desc=Desenvolvedor%20Full%20Stack&descSize=20&descAlignY=62" width="100%" />
 
-<p align="center">Tecnologia | React | TypeScript | Desenvolvimento Web</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=EF9F27&center=true&vCenter=true&width=620&height=40&lines=TypeScript+%E2%80%A2+React+%E2%80%A2+Node.js;Python+%E2%80%A2+Docker+%E2%80%A2+n8n;Buscando+minha+primeira+vaga+J%C3%BAnior" alt="Typing SVG" />
 
----
+<br/>
 
-## 🧑‍💻 Sobre mim
+<img src="https://img.shields.io/badge/Aberto_a_oportunidades-Full_Stack_J%C3%BAnior-EF9F27?style=for-the-badge&labelColor=1c1c1c" />
+<img src="https://img.shields.io/badge/Recife-PE-EF9F27?style=for-the-badge&labelColor=1c1c1c" />
 
-Sou estudante de **Análise e Desenvolvimento de Sistemas na Uninassau** e estou construindo minha trajetória profissional na área de Tecnologia, com foco em **desenvolvimento web**, **lógica de programação** e **TypeScript**, além de **Docker**, **Python**, banco de dados e automações com **n8n**.
+<br/><br/>
 
-Gosto de aprender novas tecnologias e colocar o que estudo em prática criando projetos reais, como sistemas de PDV e aplicações web.
+<a href="https://www.linkedin.com/in/eduardo-carlos-a1918023a/"><img src="https://img.shields.io/badge/LinkedIn-1c1c1c?style=for-the-badge&logo=linkedin&logoColor=EF9F27" /></a>
+<a href="mailto:eduardocarlosand514@gmail.com"><img src="https://img.shields.io/badge/Email-1c1c1c?style=for-the-badge&logo=gmail&logoColor=EF9F27" /></a>
 
-Meu objetivo é conquistar uma oportunidade na área de TI e continuar evoluindo como desenvolvedor.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,python,docker,vercel,git,github,vscode&perline=6" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/Banco_de_Dados-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-</p>
+</div>
 
 ---
 
-## 📚 Atualmente estudando
+## Sobre mim
 
-- Lógica de Programação
-- TypeScript e React
-- Desenvolvimento Web
-- Python
-- Docker
-- Automações com n8n
-- Banco de Dados
-- Deploy com Vercel
-- Git e GitHub
-- Desenvolvimento de projetos para portfólio
+Sou estudante de **Análise e Desenvolvimento de Sistemas na Uninassau** e venho construindo minha carreira em tecnologia com experiência prática em **suporte técnico, infraestrutura, redes e desenvolvimento de software**.
+
+Trabalho com **JavaScript, TypeScript, React, Node.js, PHP, SQL e MySQL**, e nos meus projetos também uso **Python, Docker, n8n e Vercel**.
+
+**Objetivo:** conquistar uma oportunidade como **Desenvolvedor Full Stack Júnior**, aplicando o que sei e contribuindo com projetos e soluções reais.
 
 ---
 
-## 🚀 Projetos em destaque
+## Do CFTV ao código
 
 <table>
   <tr>
-    <td width="50%">
-      <h3>👁️ <a href="https://github.com/Eduardo-Andrade-dev/VisioAssist">VisioAssist</a></h3>
-      <p>Projeto em desenvolvimento que integra Docker, n8n, Vercel, banco de dados e Python.<br><b>TypeScript</b></p>
+    <td width="33%" valign="top">
+      <b>Comunicações e Linux</b><br/>
+      Exército Brasileiro<br/>
+      <sub>2022 a 2023</sub>
     </td>
-    <td width="50%">
-      <h3>💎 <a href="https://github.com/Eduardo-Andrade-dev/pdv-premium">PDV Premium</a></h3>
-      <p>Versão evoluída do meu sistema de ponto de venda.<br><b>TypeScript</b></p>
+    <td width="33%" valign="top">
+      <b>TI, redes e segurança eletrônica</b><br/>
+      Wprinter e Comseguro<br/>
+      <sub>2023 a 2026</sub>
     </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3>🛒 <a href="https://github.com/Eduardo-Andrade-dev/pdv">PDV</a></h3>
-      <p>Sistema de ponto de venda para controle de vendas.<br><b>TypeScript</b></p>
-    </td>
-    <td width="50%">
-      <h3>🎴 <a href="https://github.com/Eduardo-Andrade-dev/Poke-Deck">Poke-Deck</a></h3>
-      <p>Aplicação web sobre Pokémon (fork de iraquitan-italo/Poke-Deck).<br><b>JavaScript</b></p>
+    <td width="33%" valign="top">
+      <b>Desenvolvimento Full Stack</b><br/>
+      ADS na Uninassau<br/>
+      <sub>2025 até hoje</sub>
     </td>
   </tr>
+</table>
+
+Minha vivência com CFTV, redes, Linux e atendimento a usuários me deu o hábito de diagnosticar e resolver problemas reais, e é isso que eu levo para o código.
+
+---
+
+## Construindo agora
+
+<a href="https://github.com/Eduardo-Andrade-dev/VisioAssist">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Andrade-dev&repo=VisioAssist&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true" />
+</a>
+
+Projeto em desenvolvimento que integra **Docker, n8n, Vercel, banco de dados e Python**.
+
+---
+
+## Stack
+
+<p>
+  <b>Front-end</b><br/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,vite&theme=dark" />
+</p>
+
+<p>
+  <b>Back-end e dados</b><br/>
+  <img src="https://skillicons.dev/icons?i=nodejs,php,python,mysql&theme=dark" />
+</p>
+
+<p>
+  <b>DevOps e automação</b><br/>
+  <img src="https://skillicons.dev/icons?i=docker,vercel,linux,git,github&theme=dark" />
+  <img src="https://img.shields.io/badge/n8n-1c1c1c?style=for-the-badge&logo=n8n&logoColor=EF9F27" />
+</p>
+
+---
+
+## Projetos
+
+<table>
   <tr>
-    <td width="50%">
-      <h3>⚛️ <a href="https://github.com/Eduardo-Andrade-dev/Atividade-pr-tica-com-react">Atividade prática com React</a></h3>
-      <p>Exercícios práticos para treinar os fundamentos do React.<br><b>JavaScript</b></p>
-    </td>
-    <td width="50%">
-      <h3>📌 <a href="https://github.com/Eduardo-Andrade-dev/menu-fixo-">Menu fixo</a></h3>
-      <p>Menu de navegação fixo feito com HTML e CSS.<br><b>HTML</b></p>
-    </td>
+    <td width="50%"><a href="https://github.com/Eduardo-Andrade-dev/pdv-premium"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Andrade-dev&repo=pdv-premium&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Eduardo-Andrade-dev/pdv"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Andrade-dev&repo=pdv&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true" width="100%" /></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Eduardo-Andrade-dev/Poke-Deck"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Andrade-dev&repo=Poke-Deck&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true" width="100%" /></a></td>
+    <td width="50%"><a href="https://github.com/Eduardo-Andrade-dev/Atividade-pr-tica-com-react"><img src="https://github-readme-stats.vercel.app/api/pin/?username=Eduardo-Andrade-dev&repo=Atividade-pr-tica-com-react&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true" width="100%" /></a></td>
   </tr>
 </table>
 
 ---
 
-## 🎓 Formação
+## Formação e certificações
 
-**Análise e Desenvolvimento de Sistemas**
-
-Uninassau
-
----
-
-## 📊 GitHub
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Eduardo-Andrade-dev&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardo-Andrade-dev&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Uninassau (2025 a 2026)
+- **Ensino Técnico em Informática**, SENAI/PE (2023 a 2024)
+- Kick-Off Embarque Digital: Metodologia Ágil (Scrum)
+- Kick-Off Embarque Digital: Lean Canvas
+- Estágio básico de Linux
 
 ---
 
-## 🌱 Minhas contribuições
+## GitHub
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Eduardo-Andrade-dev&theme=tokyo-night&hide_border=true" />
-</p>
+<table align="center">
+  <tr>
+    <td><img width="100%" src="https://github-readme-stats.vercel.app/api?username=Eduardo-Andrade-dev&show_icons=true&theme=dark&title_color=EF9F27&icon_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true&card_width=450" /></td>
+    <td><img width="100%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Eduardo-Andrade-dev&layout=compact&theme=dark&title_color=EF9F27&text_color=E8E6DF&bg_color=1c1c1c&hide_border=true&card_width=450" /></td>
+  </tr>
+</table>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Eduardo-Andrade-dev/Eduardo-Andrade-dev/output/github-snake-dark.svg" />
+  <img alt="Cobrinha das contribuições" src="https://raw.githubusercontent.com/Eduardo-Andrade-dev/Eduardo-Andrade-dev/output/github-snake.svg" />
+</picture>
 
-## 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-carlos-a1918023a/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:eduardo.carlosand514@gmail.com)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=1c1c1c&height=100&section=footer" width="100%" />
